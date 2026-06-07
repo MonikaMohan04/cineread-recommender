@@ -1,0 +1,86 @@
+id,title,type,genre,mood,tags,description,rating,year
+1,Inception,movie,sci-fi thriller,mind-bending,dreams reality heist psychological complex layered,A thief who steals corporate secrets through dream-sharing technology is given the task of planting an idea,8.8,2010
+2,Interstellar,movie,sci-fi drama,emotional,space time travel science emotional epic visuals,A team of explorers travel through a wormhole in space in an attempt to ensure humanitys survival,8.6,2014
+3,The Dark Knight,movie,action thriller,thrilling,batman superhero crime action intense dark psychological,Batman faces the Joker a criminal mastermind who wants to plunge Gotham into anarchy,9.0,2008
+4,Forrest Gump,movie,drama comedy,feel-good,life journey heartwarming inspirational history classic,The story of a man with low IQ who accomplishes great things and experiences key historical events,8.8,1994
+5,The Matrix,movie,sci-fi action,mind-bending,simulation reality action philosophy cyber dystopia,A hacker learns reality is a simulation and joins rebels fighting against machines,8.7,1999
+6,Parasite,movie,thriller drama,dark,class social commentary suspense korean twist dark,A poor family schemes to become employed by a wealthy family by infiltrating their household,8.6,2019
+7,La La Land,movie,romance musical,feel-good,music love ambition dreams jazz romantic nostalgic,A jazz musician and an aspiring actress fall in love while pursuing their dreams in LA,8.0,2016
+8,Avengers Endgame,movie,action sci-fi,thrilling,superhero action epic adventure teamwork battle,The Avengers assemble once more to reverse Thanos actions and restore balance to the universe,8.4,2019
+9,The Shawshank Redemption,movie,drama,emotional,hope prison friendship redemption classic inspirational,Two imprisoned men bond over years finding solace and eventual redemption through acts of decency,9.3,1994
+10,Spirited Away,movie,animation fantasy,magical,fantasy adventure japanese anime magical coming-of-age,A young girl wanders into a world ruled by gods witches and monsters and her parents are turned into pigs,8.6,2001
+11,Whiplash,movie,drama,intense,music obsession ambition drumming intense pressure,A young drummer enrolls in a music conservatory where he comes under the wing of an abusive instructor,8.5,2014
+12,Get Out,movie,horror thriller,dark,race social horror psychological twist suspense,A Black man visits his white girlfriends family estate and discovers a disturbing secret,7.7,2017
+13,The Grand Budapest Hotel,movie,comedy adventure,feel-good,quirky colorful comedy friendship Europe hotel mystery,A writer encounters the owner of an ageing hotel and he tells of his early years serving as a lobby boy,8.1,2014
+14,Pulp Fiction,movie,crime thriller,mind-bending,crime nonlinear dark humor violence cult classic,The lives of two mob hitmen a boxer and others intertwine in four tales of violence and redemption,8.9,1994
+15,Her,movie,romance sci-fi,emotional,AI love loneliness futuristic emotional introspective,A lonely writer develops an unlikely relationship with an operating system designed to meet his every need,8.0,2013
+16,Coco,movie,animation family,feel-good,family music death culture colorful heartwarming,A young boy is transported to the land of the dead where he seeks his great-great-grandfather,8.4,2017
+17,Mad Max Fury Road,movie,action thriller,thrilling,post-apocalyptic action chase survival intense feminist,In a post-apocalyptic wasteland a woman rebels against a tyrannical ruler in search of her homeland,8.1,2015
+18,The Social Network,movie,drama biography,intense,tech startup ambition betrayal facebook rivalry,The story of the founding of Facebook and the lawsuits that followed from people who claimed a stake,7.7,2010
+19,Eternal Sunshine of the Spotless Mind,movie,romance sci-fi,emotional,memory love loss bittersweet sci-fi emotional,A couple undergo a procedure to erase each other from their memories,8.3,2004
+20,Knives Out,movie,mystery comedy,fun,whodunit mystery family comedy clever twist,A detective investigates the death of a wealthy crime novelist surrounded by his dysfunctional family,7.9,2019
+21,Inside Out,movie,animation drama,emotional,emotions psychology family growth colorful heartwarming,A young girl moves to a new city and her emotions guide her through the transition,8.1,2015
+22,The Prestige,movie,thriller mystery,mind-bending,magic rivalry obsession twist dark mystery,Two stage magicians compete to create the ultimate illusion while sacrificing everything they have,8.5,2006
+23,Dune,movie,sci-fi epic,thrilling,desert politics power sci-fi epic world-building,A noble family becomes embroiled in a war for the most important resource in the galaxy,8.0,2021
+24,Everything Everywhere All at Once,movie,sci-fi comedy,mind-bending,multiverse family action comedy emotional absurd,A middle-aged Chinese immigrant is swept up in an adventure to connect parallel universes,7.8,2022
+25,The Wolf of Wall Street,movie,drama biography,intense,greed excess money crime dark humor ambition,Based on the story of Jordan Belfort an American stockbroker convicted of fraud,8.2,2013
+26,Amélie,movie,romance comedy,feel-good,french quirky love imagination fantasy romantic,A shy waitress decides to change the lives of those around her for the better while struggling with her own isolation,8.3,2001
+27,Black Swan,movie,thriller drama,dark,ballet obsession psychological dark identity,A ballet dancer wins the lead role in Swan Lake only to find herself struggling to maintain her sanity,8.0,2010
+28,The Truman Show,movie,drama sci-fi,mind-bending,reality TV surveillance identity freedom illusion,An insurance salesman discovers his whole life is actually a reality TV show,8.1,1998
+29,Parasite,movie,horror thriller,dark,supernatural horror family evil possession,A family encounters a supernatural entity that turns their lives upside down,7.3,2023
+30,Soul,movie,animation drama,emotional,music purpose life death jazz introspective,A musician who has lost his passion for music is transported out of his body and must find his way back,8.1,2020
+31,The Alchemist,book,fiction adventure,inspirational,journey dreams destiny philosophy self-discovery,A young shepherd embarks on a journey to find treasure and discovers the meaning of life,4.7,1988
+32,Atomic Habits,book,non-fiction self-help,motivational,habits productivity change growth practical,A practical guide to building good habits and breaking bad ones using science-backed techniques,4.8,2018
+33,1984,book,fiction dystopia,dark,surveillance totalitarianism freedom political dark future,A man living in a totalitarian society begins to question the oppressive government,4.7,1949
+34,Harry Potter and the Sorcerers Stone,book,fiction fantasy,magical,magic school friendship adventure coming-of-age,A young boy discovers he is a wizard and is invited to attend Hogwarts School of Witchcraft,4.8,1997
+35,The Hitchhikers Guide to the Galaxy,book,fiction comedy,fun,space comedy absurd adventure philosophy humor,An ordinary man is whisked away into space after Earth is demolished for a hyperspace bypass,4.7,1979
+36,To Kill a Mockingbird,book,fiction drama,emotional,justice race childhood compassion moral courage,A lawyer defends a Black man accused of a crime in the American South seen through his daughters eyes,4.8,1960
+37,Sapiens,book,non-fiction history,mind-bending,humanity history evolution society culture big picture,A brief history of humankind exploring how biology and history have defined us,4.7,2011
+38,The Great Gatsby,book,fiction drama,melancholic,wealth ambition love loss american dream jazz age,A mysterious millionaire pursues a lost love against the backdrop of the roaring twenties,4.6,1925
+39,Dune,book,fiction sci-fi,thrilling,desert politics power ecology epic world-building,A young nobleman becomes the leader of a desert people in a galaxy-spanning empire,4.8,1965
+40,The Midnight Library,book,fiction fantasy,emotional,choices regrets life possibilities parallel,A woman discovers a library between life and death containing books of all her possible lives,4.4,2020
+41,Educated,book,non-fiction memoir,inspirational,family survival education resilience self-discovery,A memoir about a woman who grows up in a survivalist family and eventually earns a PhD from Cambridge,4.7,2018
+42,The Hunger Games,book,fiction dystopia,thrilling,survival action dystopia rebellion young-adult,In a dystopian future teenagers are forced to compete in a televised battle to the death,4.7,2008
+43,Rich Dad Poor Dad,book,non-fiction finance,motivational,money finance investing mindset practical,Personal finance advice contrasting the financial philosophies of two father figures,4.7,1997
+44,The Kite Runner,book,fiction drama,emotional,friendship guilt redemption Afghanistan family,A story of friendship and betrayal set against the backdrop of Afghanistans turbulent history,4.7,2003
+45,Think and Grow Rich,book,non-fiction self-help,motivational,success mindset goals achievement wealth,A philosophy of success and achievement drawing on the lives of wealthy individuals,4.7,1937
+46,The Girl with the Dragon Tattoo,book,fiction thriller,dark,mystery crime hacking investigation suspense,A journalist and a hacker investigate a decades-old disappearance of a wealthy familys heir,4.6,2005
+47,Brave New World,book,fiction dystopia,mind-bending,society control pleasure technology dystopia,A futuristic World State where people are genetically engineered and psychologically conditioned,4.6,1932
+48,The Power of Now,book,non-fiction spirituality,calming,mindfulness presence peace meditation spiritual,A guide to spiritual enlightenment emphasizing the importance of living in the present moment,4.6,1997
+49,Gone Girl,book,fiction thriller,dark,marriage mystery dark twist psychological,A woman disappears on her anniversary and suspicion falls on her husband,4.5,2012
+50,The Lord of the Rings,book,fiction fantasy,epic,adventure magic friendship good vs evil quest,A hobbit embarks on an epic quest to destroy a powerful ring and save Middle-earth,4.9,1954
+51,Man Search for Meaning,book,non-fiction psychology,emotional,survival meaning holocaust philosophy resilience,A psychiatrist chronicles his experiences in Nazi concentration camps and finding meaning in suffering,4.7,1946
+52,The Subtle Art of Not Giving a F*ck,book,non-fiction self-help,motivational,mindset values priorities brutal honesty practical,A counterintuitive approach to living a good life by focusing on what truly matters,4.5,2016
+53,Sherlock Holmes,book,fiction mystery,fun,detective mystery clever investigation crime Victorian,A brilliant detective uses logic and observation to solve seemingly impossible crimes,4.7,1887
+54,The Fault in Our Stars,book,fiction romance,emotional,love cancer teen heartbreaking sad beautiful,Two teenagers with cancer fall in love and struggle to cope with the reality of their illness,4.6,2012
+55,Becoming,book,non-fiction memoir,inspirational,leadership race identity resilience ambition,The memoir of Michelle Obama sharing her personal journey from Chicago to the White House,4.7,2018
+56,Project Hail Mary,book,fiction sci-fi,thrilling,space survival science problem-solving adventure,An astronaut wakes up alone in a spacecraft with no memory and must save Earth,4.8,2021
+57,The Psychology of Money,book,non-fiction finance,motivational,money behavior decisions investing mindset,Timeless lessons on wealth greed and happiness through stories and examples,4.7,2020
+58,Normal People,book,fiction romance,emotional,love relationships college complex emotional,Two Irish teenagers navigate their complicated relationship through college and beyond,4.4,2018
+59,The Body Keeps the Score,book,non-fiction psychology,calming,trauma healing therapy psychology science,Explores how trauma affects the body and mind and paths to recovery,4.7,2014
+60,A Brief History of Time,book,non-fiction science,mind-bending,physics universe cosmology space science,An exploration of our knowledge of space time and the nature of the universe,4.7,1988
+61,Crazy Rich Asians,movie,romance comedy,feel-good,love wealth family culture wedding fun romantic,A professor travels to Singapore for her boyfriends friends wedding and discovers he is incredibly wealthy,7.0,2018
+62,The Notebook,movie,romance drama,emotional,love memory old age heartwarming sad,A young couple falls in love in the 1940s but their relationship is threatened by class differences,7.8,2004
+63,Jurassic Park,movie,sci-fi adventure,thrilling,dinosaurs science danger island action,Scientists clone dinosaurs to create a theme park but the dinosaurs escape causing chaos,8.1,1993
+64,The Lion King,movie,animation drama,emotional,family betrayal redemption africa music heartwarming,A young lion prince flees his kingdom after his fathers murder only to return to claim his throne,8.5,1994
+65,Titanic,movie,romance drama,emotional,love tragedy history ship heartbreaking,A seventeen-year-old aristocrat falls in love with a kind poor artist aboard the ill-fated Titanic,7.9,1997
+66,Home Alone,movie,comedy family,fun,christmas family comedy clever traps holiday,An eight-year-old troublemaker is accidentally left behind when his family flies to France,7.7,1990
+67,The Pursuit of Happyness,movie,drama biography,inspirational,struggle poverty success fatherhood resilience,A struggling salesman takes custody of his son and together they face hardship while pursuing his dream,8.0,2006
+68,Dead Poets Society,movie,drama,inspirational,poetry school rebellion individuality inspiration,An English teacher inspires his students with poetry to seize the day and live life to the fullest,8.1,1989
+69,Taare Zameen Par,movie,drama,emotional,dyslexia art school teacher India heartwarming,A dyslexic child struggles at school until a caring teacher helps him discover his artistic talent,8.5,2007
+70,3 Idiots,movie,comedy drama,feel-good,friendship engineering India humor life lessons,Three friends navigate their college years with humor and wisdom challenging the education system,8.4,2009
+71,Dangal,movie,drama biography,inspirational,wrestling women sports India father daughters,A former wrestler trains his daughters to become world-class wrestlers in rural India,8.4,2016
+72,The Lunchbox,movie,romance drama,emotional,love letters Mumbai food connection longing,A mistaken delivery in Mumbais tiffin service builds an unexpected connection between two people,7.8,2013
+73,Queen,movie,drama,inspirational,solo travel self-discovery India women independence,A young woman goes on her honeymoon alone after being abandoned and discovers herself,8.1,2014
+74,Masaan,movie,drama romance,melancholic,love loss grief river India realistic,Two distinct stories of loss guilt and forbidden love set against the backdrop of Varanasi,8.2,2015
+75,Chak De India,movie,drama sports,inspirational,hockey women teamwork India comeback sports,A disgraced hockey player coaches the Indian womens national team and leads them to victory,8.2,2007
+76,Atomic Habits,book,non-fiction self-help,motivational,habits systems improvement daily practice change,Proven framework for building good habits breaking bad ones and mastering tiny behaviors,4.8,2018
+77,Zero to One,book,non-fiction business,motivational,startup innovation entrepreneurship future tech,Notes on startups and how to build companies that create new things rather than copying existing ones,4.6,2014
+78,Deep Work,book,non-fiction productivity,motivational,focus concentration productivity career skill,Rules for focused success in a distracted world through cultivating deep focused work habits,4.6,2016
+79,The Lean Startup,book,non-fiction business,motivational,startup agile validation business entrepreneurship,How todays entrepreneurs use continuous innovation to create radically successful businesses,4.6,2011
+80,Ikigai,book,non-fiction philosophy,calming,purpose happiness Japan longevity lifestyle meaning,The Japanese secret to a long and happy life through finding your reason for being,4.6,2016
+81,The Monk Who Sold His Ferrari,book,fiction self-help,inspirational,wisdom spirituality simplicity purpose journey,A lawyer has a heart attack and embarks on a journey to find true meaning and fulfillment in life,4.5,1997
+82,Wings of Fire,book,non-fiction biography,inspirational,India science dream perseverance leadership,The autobiography of APJ Abdul Kalam covering his early life and journey to becoming President of India,4.8,1999
+83,Five Point Someone,book,fiction comedy,fun,IIT engineering friendship India college humor,Three friends struggle to survive at IIT Delhi learning that grades are not everything,4.5,2004
+84,The White Tiger,book,fiction drama,dark,class india ambition crime social commentary,A self-made Indian entrepreneur tells his story of rising from poverty through dark means,4.5,2008
+85,Malgudi Days,book,fiction short stories,feel-good,India small town life humor characters nostalgic,A collection of stories set in the fictional South Indian town of Malgudi capturing everyday life,4.7,1943
